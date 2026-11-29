@@ -54,7 +54,7 @@ Background: 4+ years of production data engineering (banking data lakes, PySpark
 <!-- ============ 3. STAT CARDS ============ -->
 ## GitHub stats
 <p align="center">
-  <img height="165" src="https://YOUR-STATS.vercel.app/api?username=Zain-ul-Abdin45&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Zain-ul-Abdin45&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent"/>
   <img height="165" src="https://YOUR-STATS.vercel.app/api/top-langs/?username=Zain-ul-Abdin45&layout=compact&hide_border=true&theme=transparent&exclude_repo=airflow,open-webui,docling"/>
 </p>
 <p align="center">
