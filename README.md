@@ -47,7 +47,7 @@ Background: 4+ years of production data engineering (banking data lakes, PySpark
 | [data-copilot](https://github.com/Zain-ul-Abdin45/data-copilot) | Grounded text-to-SQL on a dbt/MetricFlow semantic layer, PII masking, 3 engines | 18 golden + 19 stress eval cases · dbt tests 23/23 pass · ![CI](https://github.com/Zain-ul-Abdin45/data-copilot/actions/workflows/tests.yml/badge.svg) |
 | [dataveil](https://github.com/Zain-ul-Abdin45/dataveil) | Local PII classification and data profiling, aggregate-only (no LLM-written code) | [Benchmarks on 1M / 10M rows](https://zain-ul-abdin45.github.io/dataveil/benchmarks/) · ![CI](https://github.com/Zain-ul-Abdin45/dataveil/actions/workflows/ci.yml/badge.svg) |
 | [sqlmesh-mcp](https://github.com/Zain-ul-Abdin45/sqlmesh-mcp) | MCP server: column-level lineage, plans, audits for LLM agents | ![CI](https://github.com/Zain-ul-Abdin45/sqlmesh-mcp/actions/workflows/ci.yml/badge.svg) |
-| [rag-assistant](https://github.com/Zain-ul-Abdin45/rag-assistant) | Hybrid RAG (BM25 + pgvector + RRF), conversation memory, streaming | Recall@5: **__%** · MRR: **__** *(add after the eval run)* |
+| [rag-assistant](https://github.com/Zain-ul-Abdin45/rag-assistant) | Hybrid RAG (BM25 + pgvector + RRF), conversation memory, streaming |
 | [easy-language-safety-checks](https://github.com/Zain-ul-Abdin45/easy-language-safety-checks) | Research (TH OWL, KI-InnOMATiV): safety checks for small LMs | Pre-registered gates; negative results reported honestly |
 | Habib Bank Limited (prod) | Data lake over 8 banking source systems | Credit-card ETL **2 h → < 10 min** |
 
