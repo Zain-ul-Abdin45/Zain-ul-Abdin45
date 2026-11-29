@@ -66,13 +66,11 @@ Background: 4+ years of production data engineering (banking data lakes, PySpark
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Zain-ul-Abdin45&hide_border=true&area=true&theme=github-compact"/>
 </p>
-<!-- Optional animated snake (needs a workflow, see instructions): -->
-<!--
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zain-ul-Abdin45/Zain-ul-Abdin45/output/github-snake-dark.svg"/>
   <img alt="contribution snake" src="https://raw.githubusercontent.com/Zain-ul-Abdin45/Zain-ul-Abdin45/output/github-snake.svg"/>
 </picture>
--->
 
 <!-- ============ 5. REPOS ============ -->
 ## Featured repos
